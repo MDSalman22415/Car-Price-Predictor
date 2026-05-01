@@ -1,0 +1,108 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body.bg-dark {
+    background: linear-gradient(135deg, #1e1e2f, #2c3e50);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Header */
+.card-header {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    color: white;
+    border-radius: 20px 20px 0 0;
+}
+
+.card-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Form spacing */
+.form-group {
+    margin: 20px auto;
+}
+
+/* Inputs & Select */
+.form-control {
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+/* Focus effect */
+.form-control:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 10px rgba(79, 172, 254, 0.5);
+}
+
+/* Labels */
+label {
+    margin-bottom: 8px;
+    display: block;
+    font-size: 16px;
+}
+
+/* Button */
+.btn-primary {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+.btn-primary:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #764ba2, #667eea);
+}
+
+/* Prediction text */
+#prediction {
+    color: #00ffcc;
+    font-weight: bold;
+    font-size: 22px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card {
+        padding: 10px;
+    }
+
+    .card-header h1 {
+        font-size: 22px;
+    }
+}
